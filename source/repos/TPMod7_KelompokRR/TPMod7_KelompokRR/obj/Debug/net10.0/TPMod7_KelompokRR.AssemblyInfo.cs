@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TPMod7_KelompokRR")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84c0f4f2d515cef7bb13df69da53563b068dc5d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bc21ade0e7a7bbff625eb0a554811a9a5f7db47")]
 [assembly: System.Reflection.AssemblyProductAttribute("TPMod7_KelompokRR")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TPMod7_KelompokRR")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
