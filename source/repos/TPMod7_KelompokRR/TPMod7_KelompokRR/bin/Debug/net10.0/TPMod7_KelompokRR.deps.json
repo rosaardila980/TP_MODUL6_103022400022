@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TPMod7_KelompokRR/1.0.0": {
+        "runtime": {
+          "TPMod7_KelompokRR.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TPMod7_KelompokRR/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

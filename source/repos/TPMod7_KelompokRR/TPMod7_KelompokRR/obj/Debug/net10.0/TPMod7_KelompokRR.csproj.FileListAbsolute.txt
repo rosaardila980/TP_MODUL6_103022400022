@@ -1,0 +1,16 @@
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TPMod7_KelompokRR.exe
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TPMod7_KelompokRR.deps.json
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TPMod7_KelompokRR.runtimeconfig.json
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TPMod7_KelompokRR.dll
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TPMod7_KelompokRR.pdb
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.AssemblyInfoInputs.cache
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.AssemblyInfo.cs
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.csproj.CoreCompileInputs.cache
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.sourcelink.json
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.dll
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\refint\TPMod7_KelompokRR.dll
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.pdb
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\TPMod7_KelompokRR.genruntimeconfig.cache
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\obj\Debug\net10.0\ref\TPMod7_KelompokRR.dll
+C:\Users\Rosa Ardila\source\repos\TPMod7_KelompokRR\TPMod7_KelompokRR\bin\Debug\net10.0\TP7_1_103022400022.json

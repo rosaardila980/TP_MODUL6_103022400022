@@ -1,0 +1,16 @@
+{
+    "courses": [
+        {
+            "code": "KPL",
+            "name": "Konstruksi Perangkat Lunak"
+        },
+        {
+            "code": "DJK",
+            "name": "Dasar Jaringan Komputer"
+        },
+        {
+            "code": "IMK",
+            "name": "Interaksi Manusia Komputer"
+        }
+    ]
+}
